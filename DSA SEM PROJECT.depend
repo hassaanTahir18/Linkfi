@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1734850781 source:c:\users\hassa\onedrive\documents\third semester\dsa\codes\dsa sem project\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<cstdlib>
+	<iomanip>
+
